@@ -1,0 +1,32 @@
+{
+  "fileType": "fixed-length",
+  "recordLength": 80,
+  "recordTypes": {
+    "0000": {
+      "description": "Transmission Header",
+      "fields": [
+        { "name": "transactionType",     "start": 1,  "length": 4,  "type": "number" },
+        { "name": "transmissionSeq",     "start": 5,  "length": 6,  "type": "number" },
+        { "name": "transmissionDate",    "start": 11, "length": 6,  "type": "date",   "format": "MMDDYY" },
+        { "name": "transmissionTime",    "start": 17, "length": 4,  "type": "time",   "format": "HHMM" },
+        { "name": "lastTransmissionDate","start": 21, "length": 6,  "type": "date",   "format": "MMDDYY" },
+        { "name": "lastTransmissionTime","start": 27, "length": 4,  "type": "time",   "format": "HHMM" },
+        { "name": "repCode",             "start": 31, "length": 4,  "type": "string", "align": "left" },
+        { "name": "vendorCode",          "start": 35, "length": 2,  "type": "string", "align": "left" },
+        { "name": "filler",              "start": 37, "length": 44, "type": "string", "ignore": true }
+      ]
+    },
+
+    "9999": {
+      "description": "Transmission Trailer",
+      "fields": [
+        { "name": "transactionType",  "start": 1,  "length": 4,  "type": "number" },
+        { "name": "transmissionSeq",  "start": 5,  "length": 6,  "type": "number" },
+        { "name": "transmissionDate", "start": 11, "length": 6,  "type": "date",   "format": "MMDDYY" },
+        { "name": "transmissionTime", "start": 17, "length": 4,  "type": "time",   "format": "HHMM" },
+        { "name": "totalRecordsSent", "start": 21, "length": 6,  "type": "number" },
+        { "name": "filler",           "start": 27, "length": 54, "type": "string", "ignore": true }
+      ]
+    }
+  }
+}

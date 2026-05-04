@@ -1,0 +1,51 @@
+[
+  {
+    "transactionType": "0000",
+    "transmissionSeq": "000001",
+    "transmissionDate": "040826",
+    "transmissionTime": "1725",
+    "lastTransmissionDate": "616 M",
+    "lastTransmissionTime": "T",
+    "repCode": "",
+    "vendorCode": "",
+    "line_number": 1
+  },
+  {
+    "transactionType": "9999",
+    "transmissionSeq": "000044",
+    "transmissionDate": "040826",
+    "transmissionTime": "1725",
+    "totalRecordsSent": "000044",
+    "line_number": 2
+  },
+  {
+    "transactionType": "0000",
+    "transmissionSeq": "000001",
+    "transmissionDate": "040678",
+    "transmissionTime": "1725",
+    "lastTransmissionDate": "656 R",
+    "lastTransmissionTime": "T",
+    "repCode": "",
+    "vendorCode": "",
+    "line_number": 3
+  },
+  {
+    "transactionType": "0000",
+    "transmissionSeq": "678961",
+    "transmissionDate": "060679",
+    "transmissionTime": "1725",
+    "lastTransmissionDate": "816 R",
+    "lastTransmissionTime": "T",
+    "repCode": "",
+    "vendorCode": "",
+    "line_number": 4
+  },
+  {
+    "transactionType": "9999",
+    "transmissionSeq": "000055",
+    "transmissionDate": "040826",
+    "transmissionTime": "1725",
+    "totalRecordsSent": "000067",
+    "line_number": 5
+  }
+]

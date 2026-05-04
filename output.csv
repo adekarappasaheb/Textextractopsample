@@ -1,0 +1,6 @@
+line_number,type_code,transactionType,transmissionSeq,transmissionDate,transmissionTime,lastTransmissionDate,lastTransmissionTime,repCode,vendorCode,totalRecordsSent
+1,0000,0000,000001,040826,1725,616 M,T,,,
+2,9999,9999,000044,040826,1725,,,,,000044
+3,0000,0000,000001,040678,1725,656 R,T,,,
+4,0000,0000,678961,060679,1725,816 R,T,,,
+5,9999,9999,000055,040826,1725,,,,,000067
